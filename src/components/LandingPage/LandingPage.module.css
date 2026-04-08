@@ -1,0 +1,29 @@
+.page {
+  position: relative;
+  overflow-x: clip;
+}
+
+.shell {
+  width: min(var(--container), 100%);
+  margin: 0 auto;
+  padding: 18px var(--pad) 0;
+  position: relative;
+}
+
+.main {
+  padding-bottom: 40px;
+}
+
+.mintBand {
+  margin-top: 18px;
+  margin-inline: calc(50% - 50vw);
+  width: 100vw;
+  background: var(--bg-mint);
+}
+
+@media (max-width: 740px) {
+  .shell {
+    padding-top: 14px;
+    padding-inline: 18px;
+  }
+}

@@ -1,0 +1,82 @@
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr 44px;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 6px;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  transition: background-color 420ms ease, color 420ms ease;
+}
+
+.row:hover {
+  background: rgba(17, 16, 19, 0.03);
+}
+
+.active {
+  background: rgba(17, 16, 19, 0.03);
+}
+
+.left {
+  color: rgba(17, 16, 19, 0.62);
+  font-size: 12px;
+  line-height: 1.4;
+  transition: color 420ms ease;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.6px;
+  font-size: clamp(20px, 3.2vw, 34px);
+  line-height: 1.15;
+  text-align: center;
+  transition: color 420ms ease;
+}
+
+.active .title {
+  color: rgba(17, 16, 19, 0.92);
+}
+
+.active .left {
+  color: rgba(17, 16, 19, 0.74);
+}
+
+.arrow {
+  font-size: 22px;
+  color: rgba(17, 16, 19, 0.55);
+  display: grid;
+  place-items: center;
+  transition: transform 420ms ease, color 420ms ease;
+}
+
+.active .arrow {
+  transform: translateX(2px);
+  color: rgba(17, 16, 19, 0.7);
+}
+
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: 1fr 40px;
+    grid-template-areas:
+      'title arrow'
+      'left arrow';
+    gap: 10px 14px;
+    padding: 18px 6px;
+  }
+
+  .left {
+    grid-area: left;
+    text-align: left;
+  }
+
+  .title {
+    grid-area: title;
+    text-align: left;
+  }
+
+  .arrow {
+    grid-area: arrow;
+  }
+}
+

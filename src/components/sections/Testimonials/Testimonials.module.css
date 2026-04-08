@@ -1,0 +1,200 @@
+.section {
+  position: relative;
+  padding: 78px 0 92px;
+  overflow: hidden;
+}
+
+.header {
+  text-align: center;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -1px;
+  line-height: 1.05;
+  font-size: clamp(26px, 3.4vw, 44px);
+}
+
+.whatPill {
+  display: inline-block;
+  padding: 2px 14px 6px;
+  border-radius: 999px;
+  background: rgba(169, 222, 196, 0.75);
+}
+
+.aboutUnderline {
+  position: relative;
+  display: inline-block;
+}
+
+.aboutUnderline::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -6px;
+  bottom: 0.12em;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(232, 183, 76, 0.85);
+  transform: rotate(-2deg);
+  z-index: -1;
+}
+
+.card {
+  width: min( 550px, 100%);
+  margin: 28px auto 0;
+  border-radius: 34px;
+  padding: 54px 64px;
+  background: rgba(236, 248, 240, 0.9);
+  border: 1px solid rgba(17, 16, 19, 0.04);
+  box-shadow: none;
+  text-align: center;
+  position: relative;
+}
+
+.quote {
+  margin: 0 auto;
+  max-width: 400px;
+  color: rgba(17, 16, 19, 0.78);
+  font-size: 20px;
+  line-height: 1.7;
+  letter-spacing: -0.2px;
+}
+
+.card::before,
+.card::after {
+  position: absolute;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 96px;
+  line-height: 1;
+  color: rgba(17, 16, 19, 0.18);
+}
+
+.card::before {
+  content: '“';
+  left: 50px;
+  top: 44px;
+}
+
+.card::after {
+  content: '”';
+  right: 55px;
+  bottom: 0px;
+}
+
+.decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.avatar {
+  position: absolute;
+  border-radius: 999px;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(17, 16, 19, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.a1 {
+  width: 56px;
+  height: 56px;
+  left: 80px;
+  top: 72px;
+}
+
+.a2 {
+  width: 44px;
+  height: 44px;
+  left: 54px;
+  top: 148px;
+}
+
+.a4 {
+  width: 108px;
+  height: 108px;
+  left: 80px;
+  top: 194px;
+  background: rgba(255, 255, 255, 0.6);
+  filter: saturate(1.02);
+}
+
+.a3 {
+  width: 82px;
+  height: 82px;
+  left: 66px;
+  bottom: 82px;
+}
+
+
+.a5 {
+  width: 115px;
+  height: 115px;
+  right: 5px;
+  top: 70px;
+}
+
+.a6 {
+  width: 52px;
+  height: 52px;
+  right: 150px;
+  top: 146px;
+}
+
+.a7 {
+  width: 150px;
+  height: 150px;
+  right: 72px;
+  bottom: 74px;
+  border-width: 0;
+  box-shadow: 0 28px 70px rgba(17, 16, 19, 0.12);
+}
+
+@media (max-width: 900px) {
+  .a7 {
+    width: 120px;
+    height: 120px;
+    right: 24px;
+    bottom: 36px;
+  }
+
+  .a5,
+  .a6 {
+    right: 42px;
+  }
+}
+
+@media (max-width: 740px) {
+  .decor {
+    display: none;
+  }
+
+  .card {
+    margin-top: 18px;
+    padding: 34px 22px;
+    border-radius: 34px;
+  }
+
+  .quote {
+    font-size: 16px;
+  }
+
+  .card::before,
+  .card::after {
+    font-size: 72px;
+  }
+
+  .card::before {
+    left: 18px;
+    top: 18px;
+  }
+
+  .card::after {
+    right: 22px;
+    bottom: 14px;
+  }
+}
+

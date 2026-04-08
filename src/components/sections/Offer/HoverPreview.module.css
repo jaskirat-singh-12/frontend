@@ -1,0 +1,46 @@
+.preview {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 420ms ease;
+  z-index: 5;
+}
+
+.active {
+  opacity: 1;
+}
+
+.circle {
+  width: clamp(90px, 12vw, 90px);
+  height: clamp(90px, 12vw, 90px);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 26px 60px rgba(17, 16, 19, 0.18),
+    0 10px 22px rgba(17, 16, 19, 0.12);
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0.88);
+  transition: transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: transform;
+}
+
+.active .circle {
+  transform: scale(1);
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(1.05) contrast(1.02);
+}
+
+@media (max-width: 900px) {
+  .preview {
+    display: none;
+  }
+}
+

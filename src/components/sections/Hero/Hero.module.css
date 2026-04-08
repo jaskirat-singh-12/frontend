@@ -1,0 +1,214 @@
+
+
+.container {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+.header {
+  text-align: center;
+}
+
+.h1 {
+  margin: 0 auto;
+  max-width: 900px;
+  font-family: var(--font-display, Gerbil, Inter, system-ui, sans-serif);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  font-size: 34px;
+}
+
+@media (min-width: 640px) {
+  .h1 {
+    font-size: 48px;
+  }
+}
+
+@media (min-width: 768px) {
+  .h1 {
+    font-size: 64px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .h1 {
+    font-size: 70px;
+  }
+}
+
+.thinkers {
+  position: relative;
+  display: inline-block;
+}
+
+/* Underline highlight: absolute span, rotated to mimic brush stroke */
+.underline {
+  position: absolute;
+  left: 0;
+  right: -10px;
+  bottom: -6px;
+  height: 6px;
+  background: rgba(232, 183, 76, 0.85);
+  border-radius: 999px;
+  transform: rotate(-2deg);
+  z-index: -1;
+}
+/* 
+.pinkPill {
+  display: inline-block;
+  padding: 6px 15px;
+  border-radius: 900px;
+  background: rgba(255, 143, 177, 0.55);
+} */
+.changingPinkPill {
+  padding-right: 22px;
+  padding-left: 0%;
+  border-radius: 900px;
+  background: rgba(255, 143, 177, 0.55);
+}
+
+.greenPill {
+  display: inline-block;
+  padding: 6px 15px;
+  border-radius: 999px;
+  background: rgba(169, 222, 196, 0.8);
+}
+
+.sub {
+  margin: 24px auto 0;
+  max-width: 520px;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  .sub {
+    font-size: 16px;
+  }
+}
+
+/* Decorative elements */
+.squiggle {
+  position: absolute;
+  left: -60px;
+  top: 320px;
+  width: 120px;
+  height: 260px;
+  pointer-events: none;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .squiggle {
+    display: block;
+  }
+}
+
+.purpleBlob {
+  position: absolute;
+  right: 18px;
+  top: 140px;
+  width: 120px;
+  height: 120px;
+  /* border-top-left-radius: 120px;
+  border-top-right-radius: 120px; */
+  transform: rotate(115deg);
+  border-radius: 50%;
+  clip-path: inset(0 0 50% 0);
+  background: rgba(124, 58, 237, 0.8);
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .purpleBlob {
+    display: block;
+  }
+}
+
+/* Avatar stage */
+.avatars {
+  position: relative;
+  height: 220px;
+  margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+  .avatars {
+    height: 260px;
+    margin-top: 44px;
+  }
+}
+
+.av {
+  position: absolute;
+  border-radius: 999px;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(17, 16, 19, 0.08);
+  background: rgba(255, 255, 255, 0.5);
+
+  width: clamp(60px, 8vw, 116px);
+  height: clamp(60px, 8vw, 116px);
+}
+
+/* LEFT SIDE */
+.avL1 {
+  left: 2%;
+  bottom: 5%;
+}
+
+.avL3 {
+  left: 10%;
+  bottom: 20%;
+}
+
+.avL2 {
+  left: 40%;
+  bottom: 0%;
+}
+
+/* CENTER */
+.avC1 {
+  left: 40%;
+  transform: translateX(-50%);
+  bottom: 45%;
+}
+
+.avC2 {
+  left: 55%;
+  bottom: 35%;
+}
+
+/* RIGHT SIDE */
+.avR1 {
+  right: 27%;
+  bottom: 13%;
+}
+
+.avR2 {
+  right: 12%;
+  bottom: 40%;
+}
+
+.avR3 {
+  right: 1%;
+  bottom: 6%;
+}
+

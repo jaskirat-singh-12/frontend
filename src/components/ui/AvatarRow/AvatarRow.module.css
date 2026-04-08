@@ -1,0 +1,7 @@
+.wrap {
+  margin: 20px auto 0;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
